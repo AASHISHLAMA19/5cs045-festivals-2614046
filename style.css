@@ -1,0 +1,110 @@
+
+/* GENERAL PAGE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #white;
+    color: #lightgoldenrodyellow;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HEADINGS */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #e87516;
+    margin-bottom: 20px;
+}
+
+/* WHITE BOXES */
+.card {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* FORM LABELS */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* INPUT BOXES */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #blueviolet;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* INPUT FOCUS */
+input:focus {
+    outline: none;
+    border-color: #f28c28;
+}
+
+/* BUTTONS */
+button {
+    background-color: #f28c28;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #d96b0b;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #yellowgreen;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #blueviolet;
+}
+
+tr:hover {
+    background-color: #darkred;
+}
+
+/* LINKS */
+a {
+    color: #darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
